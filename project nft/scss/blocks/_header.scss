@@ -1,0 +1,45 @@
+.header {
+    padding-inline: var(--header-inline-padding-size);
+    padding-block: var(--header-block-padding-size);
+    background: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    & &__menu {
+        display: flex;
+        align-items: center;
+        gap: 50px;  
+        li {
+            a {
+                color: #fff;
+                text-decoration: none;
+                font-weight: 600;
+                line-height: 140%;
+                transition: 0.3s all;
+                &::after {
+                    content: '';
+                    display: block;
+                    height: 2px;
+                    width: 0%;
+                    background: var(--purple);
+                    transition: 0.3s all;
+                }
+                &:hover::after {
+                    width: 100%;
+                }
+                &:active {
+                    color: var(--purple);
+                }
+            }
+            button {
+                padding-inline: 30px;
+            }
+        }
+    }
+    & &__burger {
+        display: none;
+    }
+}

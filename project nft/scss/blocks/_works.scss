@@ -1,0 +1,25 @@
+.works {
+    padding-block: var(--padding-block-size);
+    & &__content {
+        margin-top: var(--content-margin-size);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        .works__item {
+            background: var(--dark-gray);
+            border-radius: 20px;
+            padding: 10px 30px 30px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            &-text {
+                text-align: center;
+                color: #fff;
+            }
+            &-descr {
+                margin-top: 10px;
+            }
+        }
+    }
+}
