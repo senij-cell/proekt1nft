@@ -1,0 +1,43 @@
+.discover {
+    padding-block: var(--padding-block-size);
+    & &__content {
+        margin-top: var(--content-margin-size);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        .discover__item {
+            background: var(--dark-gray);
+            border-radius: 20px;
+            &-img {
+                width: 100%;
+            }
+            &-text {
+                padding: 20px 30px 25px 30px;
+            }
+            &-owner {
+                margin-top: 5px;
+            }
+            &-info {
+                display: flex;
+                justify-content: space-between;
+                margin-top: 25px;
+                .info_item {
+                    .info_title {
+                        font-family: var(--space-mono);
+                        font-size: 12px;
+                        line-height: 110%;
+                        color: var(--gray);
+                    }
+                    .info_value {
+                        font-family: var(--space-mono);
+                        line-height: 140%;
+                        color: #fff;
+                    }
+                    &:last-child {
+                        text-align: right;
+                    }
+                }
+            }
+        }
+    }
+}

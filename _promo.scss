@@ -1,0 +1,61 @@
+.promo {
+    padding-block: 80px;
+    color: #fff;
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: start;
+        gap: 30px;
+    }
+    & &__title {
+        font-size: var(--main-title-size);
+        font-weight: 600;
+        line-height: 110%;
+        text-transform: capitalize;
+    }
+    & &__subtitle {
+        margin-top: 20px;
+    }
+    & &__btn {
+        // margin-top: 30px;
+        // padding-inline: 50px;
+        max-width: 224px;
+    }
+    .promo__info {
+        // margin-top: 30px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        &-num {
+            font-size: var(--promo-info-num-size);
+            font-family: var(--space-mono);
+            font-weight: 700;
+            line-height: 140%;
+            text-transform: capitalize;
+        }
+        &-text {
+            font-size: var(--promo-info-text-size);
+            line-height: 160%;
+            text-transform: capitalize;
+        }
+    }
+    .promo__card {
+        grid-column: 2/3;
+        grid-row: 1/4;
+        background: var(--dark-gray);
+        border-radius: 20px;
+        &-img {
+            width: 100%;
+            border-radius: 20px 20px 0 0;
+        }
+        &-text {
+            padding-block: 22px;
+            padding-inline: 20px;
+        }
+        &-title {
+            
+        }
+        &-owner {
+        }
+    }
+}

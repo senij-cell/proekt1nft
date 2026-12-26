@@ -1,0 +1,33 @@
+.collection {
+    padding-block: var(--padding-block-size);
+    & &__content {
+        margin-top: var(--content-margin-size);
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        .collection__item {
+            &-img {
+                width: 100%;
+            }
+            &-images {
+                margin-top: 15px;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+                img {
+                    width: 100%;
+                }
+                button {
+                    width: 100%;
+                    font-weight: 700;
+                    font-family: var(--space-mono);
+                    font-size: 22px;
+                    padding: 0;
+                }
+            }
+            &-text {
+                margin-top: 15px;
+            }
+        }
+    }
+}
